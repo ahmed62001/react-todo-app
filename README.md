@@ -1,6 +1,8 @@
 # TaskFlow — React Todo App
 
-A modern, responsive todo application built with React. It demonstrates reusable components, a custom hook, client-side persistence, filtering, search, editing, priorities, due dates, and theme switching.
+A modern, responsive todo application built with React and Vite. It demonstrates reusable components, a custom hook, client-side persistence, filtering, search, inline editing, priorities, due dates, and light/dark theme switching.
+
+**Live Demo:** [https://ahmed62001.github.io/react-todo-app/](https://ahmed62001.github.io/react-todo-app/)
 
 ## Features
 
@@ -48,7 +50,7 @@ src/
 
 ## Deployment
 
-This project can be deployed to Vercel, Netlify, or GitHub Pages. For GitHub Pages, configure the build output (`dist`) through a GitHub Actions workflow or a supported deployment integration.
+Automated deployment to GitHub Pages is configured in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) (with `base: '/react-todo-app/'` in [`vite.config.js`](vite.config.js)) and publishes to [https://ahmed62001.github.io/react-todo-app/](https://ahmed62001.github.io/react-todo-app/). The `dist` output can also be hosted on Vercel or Netlify.
 
 ## License
 
